@@ -1,0 +1,146 @@
+/* ifthenpay | Payments for Amelia, settings page.
+   Amelia's own stylesheet is loaded first, so the layout, menu, fields, badges and
+   buttons all wear its classes. Only what its scoped styles don't reach lives here. */
+
+.iftp-am {
+	--iftp-text: var(--map-base-yankees-text-0, #080c11);
+	--iftp-muted: var(--map-base-yankees-text--1, rgba(8, 12, 17, .6));
+	--iftp-line: var(--theme-divider, rgba(90, 108, 126, .2));
+	--iftp-brand: var(--theme-main-brand-0, #4a3bd6);
+	--iftp-card: var(--theme-ground-level-1-foreground, #fff);
+	--el-color-primary: var(--iftp-brand);
+	color: var(--iftp-text);
+	box-sizing: border-box;
+}
+
+.iftp-am *,
+.iftp-am *::before,
+.iftp-am *::after { box-sizing: border-box; }
+
+/* Header: logo and title, like Amelia's. */
+.iftp-am__header { align-items: center; }
+.iftp-am__title { margin: 0; font-size: 24px; line-height: 1.2; font-weight: 500; color: var(--iftp-text); }
+
+/* Amelia's section box (its own rule is scoped to the compiled app). */
+.iftp-am .amd-form-section {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	padding: 16px;
+	border: 1px solid var(--map-base-danube-stroke--2, var(--iftp-line));
+	border-radius: 8px;
+}
+.iftp-am__heading { margin: 0; color: var(--iftp-text); }
+.iftp-am__muted { margin: 0; color: var(--iftp-muted); font-size: 14px; line-height: 1.5; }
+.iftp-am__stack { display: flex; flex-direction: column; gap: 24px; }
+.iftp-am [hidden] { display: none !important; }
+
+/* Left menu: Amelia's menu, our links. */
+.iftp-am .am-menu-item { padding: 0; }
+.iftp-am .am-menu-item.is-disabled { opacity: .4; cursor: not-allowed; }
+.iftp-am__link {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	width: 100%;
+	height: 100%;
+	padding: 0;
+	color: inherit;
+	text-decoration: none;
+}
+.iftp-am__link:focus-visible { outline: 2px solid var(--iftp-brand); outline-offset: -2px; border-radius: 4px; }
+.iftp-am__icon { flex: none; width: 20px; height: 20px; margin: 2px; }
+
+/* Floating-label fields. The label sits on the border, so it needs the card's colour. */
+.iftp-am .am-form-item .el-form-item__label { background-color: var(--iftp-card); }
+.iftp-am .am-input .el-input__inner { width: 100%; height: 38px; }
+.iftp-am__textarea {
+	display: block;
+	width: 100%;
+	min-height: 84px;
+	padding: 14px 16px 10px;
+	border: 1px solid var(--map-base-danube-stroke-1, var(--iftp-line));
+	border-radius: 8px;
+	background: transparent;
+	color: var(--iftp-text);
+	font: inherit;
+	font-size: 16px;
+	line-height: 22px;
+	resize: vertical;
+}
+.iftp-am__textarea:hover,
+.iftp-am__textarea:focus { border-color: var(--map-brand-primary-stroke-0, var(--iftp-brand)); outline: none; }
+.iftp-am__select {
+	width: 100%;
+	height: 40px;
+	padding: 0 12px;
+	border: 1px solid var(--map-base-danube-stroke-1, var(--iftp-line));
+	border-radius: 8px;
+	background: transparent;
+	color: var(--iftp-text);
+	font-size: 16px;
+}
+
+.iftp-am .el-switch__input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
+.iftp-am .am-switch { flex: none; width: auto; }
+
+/* A method: switch, logo and name, status on the right. */
+.iftp-am__head { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.iftp-am__name { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; }
+.iftp-am__logo { height: 24px; width: auto; }
+.iftp-am__status { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.iftp-am__list { display: flex; flex-direction: column; }
+.iftp-am__row { padding: 12px 0; border-top: 1px solid var(--iftp-line); }
+.iftp-am__row:last-child { padding-bottom: 0; }
+.iftp-am__row--off .iftp-am__logo { opacity: .5; }
+.iftp-am__row--off .iftp-am__name { color: var(--iftp-muted); }
+
+.iftp-am a.am-button-action { display: inline-flex; text-decoration: none; }
+
+/* Amelia's sticky Save bar (also scoped in its app). */
+.iftp-am .amd-sticky-footer {
+	position: sticky;
+	bottom: 0;
+	z-index: 10;
+	display: flex;
+	justify-content: flex-end;
+	gap: 16px;
+	margin: auto 0 -12px;
+	padding: 12px 0;
+	border-top: 1px solid var(--iftp-line);
+	background: var(--iftp-card);
+}
+
+.iftp-am__notice { padding: 12px 16px; border-radius: 8px; font-size: 14px; line-height: 1.5; border: 1px solid var(--iftp-line); background: var(--iftp-card); }
+.iftp-am__notice--ok { border-color: #2e9e5b; }
+.iftp-am__notice--warn { border-color: #e0a030; }
+.iftp-am__notice--info { border-color: var(--iftp-brand); }
+
+.iftp-am__overlay { position: fixed; inset: 0; z-index: 100000; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(8, 12, 17, .5); }
+.iftp-am__dialog { width: 100%; max-width: 440px; max-height: 100%; overflow: auto; padding: 24px; border-radius: 12px; background: var(--iftp-card); color: var(--iftp-text); box-shadow: 0 10px 40px rgba(0, 0, 0, .25); }
+.iftp-am__dialog h2 { margin: 0 0 24px; }
+.iftp-am__dialog-actions { justify-content: flex-end; margin-top: 24px; }
+.iftp-am__error { margin: 12px 0 0; color: #d64545; font-size: 14px; }
+
+@media (max-width: 767px) {
+	.iftp-am .amd-sticky-footer { margin: 0 -16px -20px; padding: 12px 16px; }
+	.iftp-am .amd-sticky-footer > * { flex: 1; }
+	.iftp-am__status { margin-left: 0; width: 100%; }
+}
+
+.iftp-am .amd-two-columns-grid { margin-top: 4px; }
+
+.iftp-am__notice--danger { border-color: #d64545; background: rgba(214, 69, 69, .08); color: #d64545; }
+.iftp-am__notice--danger strong { font-weight: 600; }
+.iftp-am [data-iftp-confirm-release] { background: #d64545; border-color: #d64545; color: #fff; }
+.iftp-am [data-iftp-confirm-release]:hover { background: #b83636; border-color: #b83636; }
+.iftp-am label.el-switch { cursor: pointer; } .iftp-am label.el-switch.is-disabled { cursor: not-allowed; }
+.iftp-am .am-badge.iftp-am__badge--off { background: var(--iftp-line); color: var(--iftp-muted); }
+
+/* The menu stays in view while the page scrolls. Below 768px Amelia stacks it above the content, so it scrolls there. */
+@media (min-width: 768px) {
+	.iftp-am .amd-mp-layout__main__container__aside { position: sticky; top: 62px; align-self: flex-start; }
+}
+@media (min-width: 783px) {
+	.iftp-am .amd-mp-layout__main__container__aside { top: 48px; }
+}

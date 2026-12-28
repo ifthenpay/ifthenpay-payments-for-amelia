@@ -1,0 +1,14 @@
+{
+    "name": "ifthenpay/ifthenpay-payments-for-amelia",
+    "description": "Amelia integration for payments with ifthenpay: MB WAY, Multibanco reference and Pay by Link (cards, Apple Pay, Google Pay, Pix).",
+    "type": "wordpress-plugin",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "classmap": [
+            "src/"
+        ]
+    }
+}

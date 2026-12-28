@@ -1,0 +1,692 @@
+# Copyright (C) 2026 ifthenpay
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ifthenpay | Payments for Amelia 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ifthenpay-payments-for-amelia\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-18T10:58:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ifthenpay-payments-for-amelia\n"
+
+#. Plugin Name of the plugin
+#: ifthenpay-payments-for-amelia.php
+msgid "ifthenpay | Payments for Amelia"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: ifthenpay-payments-for-amelia.php
+msgid "https://github.com/ifthenpay/ifthenpay-payments-for-amelia"
+msgstr ""
+
+#. Description of the plugin
+#: ifthenpay-payments-for-amelia.php
+msgid "Amelia integration for payments with ifthenpay: MB WAY, Multibanco reference and Pay by Link (cards, Apple Pay, Google Pay, Pix)."
+msgstr ""
+
+#. Author of the plugin
+#: ifthenpay-payments-for-amelia.php
+#: src/Admin/class-settingspage.php:62
+#: src/Admin/class-settingspage.php:63
+#: src/Admin/class-settingspage.php:200
+msgid "ifthenpay"
+msgstr ""
+
+#. Author URI of the plugin
+#: ifthenpay-payments-for-amelia.php
+msgid "https://ifthenpay.com/"
+msgstr ""
+
+#: ifthenpay-payments-for-amelia.php:79
+msgid "ifthenpay | Payments for Amelia requires the Amelia booking plugin to be installed and active."
+msgstr ""
+
+#: src/Admin/class-ameliapaymentssettings.php:63
+msgid "Configure"
+msgstr ""
+
+#: src/Admin/class-ameliapaymentssettings.php:64
+msgid "Connect"
+msgstr ""
+
+#: src/Admin/class-ameliapaymentssettings.php:77
+#: src/Admin/class-settingspage.php:706
+#: src/Admin/class-settingspage.php:890
+#: src/Admin/class-settingspage.php:912
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:124
+msgid "Checking the key…"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:125
+msgid "Pick a Gateway Key"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:126
+msgid "Something went wrong, try again."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:127
+#: src/Admin/class-settingspage.php:538
+msgid "Requested"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:219
+#: src/Admin/class-settingspage.php:294
+msgid "Connection"
+msgstr ""
+
+#. translators: %s: gateway key
+#: src/Admin/class-settingspage.php:225
+#, php-format
+msgid "Connected with Gateway Key %s."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:232
+msgid "Change key"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:233
+msgid "Disconnect"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:236
+msgid "Connect your ifthenpay Backoffice Key and pick a Gateway Key. The Multibanco and MB WAY keys are read from it."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:238
+#: src/Admin/class-settingspage.php:676
+msgid "Connect ifthenpay"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:245
+msgid "I could not reach ifthenpay just now, so the methods below are not shown. Reload in a moment."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:257
+msgid "Save"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:295
+msgid "Payment Configuration"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:296
+msgid "Status Configuration"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:300
+msgid "ifthenpay settings"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:339
+msgid "What payers read"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:340
+msgid "Write the messages payers see in the payment window while their payment is waiting, done or refused. Leave a box empty to keep the default, which is shown greyed out inside it. Plain text only."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:375
+msgid "Settings saved."
+msgstr ""
+
+#. translators: %d: number of bookings released.
+#: src/Admin/class-settingspage.php:382
+#, php-format
+msgid "%d unpaid booking released."
+msgid_plural "%d unpaid bookings released."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/class-settingspage.php:391
+msgid "Amelia is set to treat pending bookings as free slots. An unpaid booking would not hold its slot, so two customers could book the same time. Turn off \"Allow booking if pending\" in Amelia, or set the default status to Approved."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:404
+msgid "Callback: not registered yet. Save to register it."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:409
+msgid "Callback: registered with ifthenpay."
+msgstr ""
+
+#. translators: %s: reason
+#: src/Admin/class-settingspage.php:416
+#, php-format
+msgid "Callback registration failed: %s"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:417
+msgid "unknown reason"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:436
+#: src/Checkout/class-paypage.php:78
+msgid "Multibanco reference"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:437
+msgid "Pays offline, can take days. Only offered when the appointment is far enough away, and the reference expires before the appointment."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:439
+#: src/Admin/class-settingspage.php:447
+#: src/Admin/class-settingspage.php:485
+msgid "Offer from (days before the appointment)"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:440
+#: src/Admin/class-settingspage.php:448
+msgid "Reference valid for (days)"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:444
+msgid "Payshop reference"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:445
+msgid "Pays in store, can take days. Offered like Multibanco, only when the appointment is far enough away."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:452
+#: src/Checkout/class-checkoutassets.php:130
+#: src/Checkout/class-paypage.php:76
+msgid "MB WAY"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:453
+msgid "Almost instant, so it is always offered, even for same-day appointments. The slot is released if it is not paid in time."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:455
+msgid "Hold the slot for (minutes)"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:461
+msgid "Payment methods"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:481
+msgid "Card, Apple Pay, Google Pay and Pix"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:483
+msgid "Paid on ifthenpay's hosted page through Pay by Link. Multibanco, Payshop and MB WAY are left out here, they have their own flow above. Visa / Mastercard is always the one preselected on that page."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:486
+msgid "Hold the slot for (hours)"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:494
+msgid "Pix"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:534
+msgid "Active"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:534
+msgid "Inactive"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:537
+msgid "Not activated"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:538
+msgid "Request activation"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:555
+msgid "Slot protection"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:556
+msgid "An unpaid booking holds its slot, so one visitor could fill a whole week. These limits stop that."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:558
+msgid "Unpaid bookings allowed at once, per email, IP and user"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:559
+msgid "Counted over the last (minutes)"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:562
+msgid "Careful:"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:563
+msgid "Unpaid bookings are released by themselves when their time runs out. Releasing them now cancels every one of them straight away, including customers who are still about to pay. A Multibanco or Payshop reference they already have can still be paid, but the booking will no longer exist and the slot may go to someone else. This cannot be undone."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:566
+msgid "Release unpaid bookings now"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:656
+msgid "Release all unpaid bookings?"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:657
+msgid "Every unpaid booking will be cancelled right now, including customers who are still about to pay. This cannot be undone."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:659
+#: src/Admin/class-settingspage.php:691
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:660
+msgid "Yes, release them"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:678
+msgid "Backoffice Key"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:684
+msgid "Gateway Key"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:692
+msgid "Continue"
+msgstr ""
+
+#: src/Admin/class-settingspage.php:783
+msgid "That is not a Backoffice Key. It looks like 0000-0000-0000-0000."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:789
+msgid "ifthenpay does not recognise that Backoffice Key."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:798
+msgid "I could not reach ifthenpay. Try again in a moment."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:801
+msgid "This Backoffice Key has no Gateway Key yet. Create one in your ifthenpay Backoffice first."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:822
+msgid "That Gateway Key does not belong to this Backoffice Key."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:850
+msgid "Missing method or Gateway Key."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:855
+msgid "An activation request for this method was already sent in the last 24 hours."
+msgstr ""
+
+#: src/Admin/class-settingspage.php:858
+msgid "I could not send the request. Check that this site can send email, then try again."
+msgstr ""
+
+#: src/Api/class-apiclient.php:81
+msgid "The request could not be encoded."
+msgstr ""
+
+#: src/Api/class-apiclient.php:94
+msgid "ifthenpay rejected the credentials."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: src/Api/class-apiclient.php:101
+#, php-format
+msgid "ifthenpay returned a server error (%d)."
+msgstr ""
+
+#: src/Api/class-apiclient.php:115
+msgid "ifthenpay returned something I could not read."
+msgstr ""
+
+#: src/Api/class-callbackregistration.php:39
+msgid "The callback URL is over 300 characters, usually a long domain on a subdirectory install."
+msgstr ""
+
+#: src/Api/class-callbackregistration.php:61
+msgid "ifthenpay did not accept this callback URL."
+msgstr ""
+
+#: src/Api/class-mbwaypayment.php:81
+msgid "That number is not registered with MB WAY."
+msgstr ""
+
+#: src/Api/class-mbwaypayment.php:85
+msgid "ifthenpay could not send the MB WAY request."
+msgstr ""
+
+#: src/Api/class-multibancoreference.php:49
+msgid "ifthenpay refused the Multibanco reference."
+msgstr ""
+
+#: src/Api/class-paybylink.php:37
+msgid "ifthenpay returned an incomplete Pay by Link answer."
+msgstr ""
+
+#: src/Api/class-payshopreference.php:48
+msgid "ifthenpay refused the Payshop reference."
+msgstr ""
+
+#: src/Api/class-transactionstatus.php:42
+msgid "ifthenpay returned an unexpected answer while checking this payment."
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:120
+msgid "Secure payment"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:121
+msgid "via"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:122
+msgid "What is ifthenpay?"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:123
+msgid "A Portuguese payment institution licensed by Banco de Portugal. Your card and phone details are never shared with the business."
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:124
+msgid "Licensed by Banco de Portugal"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:125
+msgid "PCI DSS certified"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:126
+msgid "ifthenpay only handles the payment. It does not sell or deliver anything. Questions about your appointment go to the business, questions about the payment itself go to ifthenpay support."
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:127
+msgid "ifthenpay support"
+msgstr ""
+
+#. translators: %s: name of the business the customer is booking with.
+#: src/Checkout/class-checkoutassets.php:129
+#, php-format
+msgid "On your phone or statement the payment appears as ifthenpay, the payment provider for %s."
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:131
+msgid "Approve on your phone"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:132
+msgid "Multibanco"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:133
+msgid "Pay with a reference"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:134
+msgid "Payshop"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:135
+msgid "Pay in store"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:136
+#: src/Checkout/class-paypage.php:77
+msgid "Card and more"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:137
+msgid "Visa, Mastercard, Apple Pay, Google Pay"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:138
+msgid "More ways to pay are offered for appointments further ahead."
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:139
+msgid "Taking you to the payment…"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:140
+msgid "Choose a payment method to continue."
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:141
+msgid "MB WAY phone number"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:142
+msgid "9XX XXX XXX"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:143
+msgid "Send payment request"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:144
+msgid "Sending…"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:145
+msgid "Pay with MB WAY"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:146
+msgid "Enter the phone number of your MB WAY account. We send the payment request to the app."
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:149
+msgid "Time left"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:150
+msgid "Payment ID"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:151
+msgid "Amount"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:152
+msgid "Entity"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:153
+msgid "Reference"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:154
+msgid "Valid until"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:161
+msgid "Open the payment page"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:166
+msgid "Payment declined"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:167
+msgid "The MB WAY request was declined or cancelled, so nothing was charged and the slot was released."
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:168
+msgid "Book again"
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:169
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/Checkout/class-checkoutassets.php:172
+msgid "Close"
+msgstr ""
+
+#: src/Checkout/class-paymentstarter.php:56
+#: src/Checkout/class-paymentstarter.php:85
+msgid "We could not find your booking."
+msgstr ""
+
+#: src/Checkout/class-paymentstarter.php:59
+msgid "This booking is no longer held. Please book again."
+msgstr ""
+
+#: src/Checkout/class-paymentstarter.php:169
+msgid "Enter a valid Portuguese mobile number."
+msgstr ""
+
+#: src/Checkout/class-paymentstarter.php:281
+msgid "This number is not an MB WAY user. Check it and try again."
+msgstr ""
+
+#: src/Checkout/class-paymentstarter.php:284
+msgid "We could not start the payment. Please try again in a moment."
+msgstr ""
+
+#: src/Checkout/class-paypage.php:57
+msgid "Thank you"
+msgstr ""
+
+#: src/Checkout/class-paypage.php:57
+msgid "You can close this window and go back to your booking, it updates by itself."
+msgstr ""
+
+#: src/Checkout/class-paypage.php:72
+msgid "We could not find your booking"
+msgstr ""
+
+#: src/Checkout/class-paypage.php:73
+msgid "Open the booking page again to make a new one."
+msgstr ""
+
+#: src/Checkout/class-paypage.php:80
+msgid "Your appointment is held"
+msgstr ""
+
+#. translators: 1: payment method name, 2: amount, 3: hold expiry time.
+#: src/Checkout/class-paypage.php:84
+#, php-format
+msgid "Pay %2$s with %1$s before %3$s to confirm it."
+msgstr ""
+
+#: src/Payment/class-settler.php:71
+msgid "ifthenpay payment arrived after the slot was released"
+msgstr ""
+
+#. translators: 1: customer name, 2: customer email, 3: amount.
+#: src/Payment/class-settler.php:74
+#, php-format
+msgid "%1$s (%2$s) paid %3$s for an appointment whose slot was already released and is no longer free. Please contact the customer or refund the payment."
+msgstr ""
+
+#: src/Payment/class-sweeper.php:49
+msgid "Every five minutes"
+msgstr ""
+
+#: src/Support/class-messages.php:28
+msgid "Title"
+msgstr ""
+
+#: src/Support/class-messages.php:29
+msgid "Text"
+msgstr ""
+
+#: src/Support/class-messages.php:32
+msgid "MB WAY: waiting for the approval"
+msgstr ""
+
+#: src/Support/class-messages.php:33
+msgid "Payment request sent"
+msgstr ""
+
+#: src/Support/class-messages.php:34
+msgid "Open your MB WAY app and approve the payment. This screen updates by itself."
+msgstr ""
+
+#: src/Support/class-messages.php:36
+msgid "Multibanco: reference shown"
+msgstr ""
+
+#: src/Support/class-messages.php:37
+msgid "Pay with Multibanco"
+msgstr ""
+
+#: src/Support/class-messages.php:38
+msgid "Pay at an ATM or in your banking app. We confirm your appointment as soon as the payment arrives, you can close this window."
+msgstr ""
+
+#: src/Support/class-messages.php:40
+msgid "Payshop: reference shown"
+msgstr ""
+
+#: src/Support/class-messages.php:41
+msgid "Pay with Payshop"
+msgstr ""
+
+#: src/Support/class-messages.php:42
+msgid "Pay at any Payshop agent or CTT with this reference. We confirm your appointment as soon as the payment arrives, you can close this window."
+msgstr ""
+
+#: src/Support/class-messages.php:44
+msgid "Card and more: paying in the other window"
+msgstr ""
+
+#: src/Support/class-messages.php:45
+msgid "Complete the payment in the other window"
+msgstr ""
+
+#: src/Support/class-messages.php:46
+msgid "Finish paying on the ifthenpay page we opened. This screen updates by itself."
+msgstr ""
+
+#: src/Support/class-messages.php:48
+#: src/Support/class-messages.php:49
+msgid "Payment received"
+msgstr ""
+
+#: src/Support/class-messages.php:50
+msgid "Your appointment is confirmed."
+msgstr ""
+
+#: src/Support/class-messages.php:52
+#: src/Support/class-messages.php:53
+msgid "Time ran out"
+msgstr ""
+
+#: src/Support/class-messages.php:54
+msgid "The payment was not completed in time and the slot was released."
+msgstr ""
+
+#: src/Support/class-messages.php:56
+msgid "Booking not allowed"
+msgstr ""
+
+#: src/Support/class-messages.php:57
+msgid "Too many unpaid bookings"
+msgstr ""
+
+#: src/Support/class-messages.php:57
+msgid "You already have bookings waiting for payment. Pay for them, or wait until they expire, before booking again."
+msgstr ""
+
+#: src/Support/class-messages.php:58
+msgid "Method not available for that time"
+msgstr ""
+
+#: src/Support/class-messages.php:58
+msgid "That payment method is not available for this appointment time. Please choose another one."
+msgstr ""
